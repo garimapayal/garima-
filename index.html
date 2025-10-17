@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garima - Creative CV</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(120deg, #fdfbfb, #ebedee);
+      color: #333;
+    }
+    .cv-container {
+      max-width: 850px;
+      margin: 30px auto;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      overflow: hidden;
+      animation: fadeIn 1s ease-in-out;
+    }
+    .header {
+      text-align: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      padding: 40px 20px;
+      color: #fff;
+    }
+    .header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    .header p {
+      margin: 5px 0;
+      font-size: 1rem;
+    }
+    .section {
+      padding: 30px;
+      border-bottom: 1px solid #f2f2f2;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+    .section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      color: #ff758c;
+      border-left: 5px solid #ff758c;
+      padding-left: 10px;
+    }
+    .section p, .section li {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      background: #fafafa;
+      color: #666;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <div class="header">
+      <h1>Garima</h1>
+      <p>Email: garimapayal122@gmail.com | Phone: 8295747278</p>
+      <p>New Delhi</p>
+    </div>
+
+    <div class="section">
+      <h2>Career Objective</h2>
+      <p>Enthusiastic and creative student of B.Voc. Software Development (2nd Year, Ramanujan College, University of Delhi) with strong interest in content creation, digital marketing, and exam-related learning platforms. Currently preparing for competitive government exams like CDS, AFCAT, SSC CGL, and SSC CPO, which further strengthens my understanding of exam patterns and student needs. Seeking to contribute as a Founding Content Creator Intern at AptiDude, where I can combine my technical knowledge, creativity, and communication skills to create engaging educational content.</p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <p><strong>Ramanujan College, University of Delhi</strong><br>
+      B.Voc. Software Development | 2024 – Present (Currently in 2nd Year)</p>
+    </div>
+
+    <div class="section">
+      <h2>Relevant Experience & Positions</h2>
+      <p><strong>Member – Educen Society, Ramanujan College | 2025 – Present</strong></p>
+      <ul>
+        <li>Organized and participated in college-level events focused on education, innovation, and student engagement.</li>
+        <li>Collaborated with peers to design and promote content for society activities.</li>
+        <li>Developed teamwork, communication, and leadership skills through active participation.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li><strong>Content Creation:</strong> Good writing and communication skills for creating engaging educational content.</li>
+        <li><strong>Technical Tools:</strong> Basic knowledge of HTML, CSS, and beginner-level video editing tools (Canva).</li>
+        <li><strong>Digital Marketing Awareness:</strong> Familiar with social media trends, exam preparation platforms, and audience-focused strategies.</li>
+        <li><strong>Team Collaboration:</strong> Ability to work in groups to plan, execute, and deliver tasks on time.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Projects & Initiatives</h2>
+      <ul>
+        <li>Created small-scale educational notes, presentations, and digital posters as part of coursework and society work.</li>
+        <li>Assisted in promoting society events using Instagram and other student networks.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Achievements</h2>
+      <ul>
+        <li>Active participant in college academic and extracurricular events.</li>
+        <li>Recognized for creativity and initiative in student society activities.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Personal Details</h2>
+      <p>Date of Birth: 21 September 2006<br>
+      Languages Known: English, Hindi<br>
+      Location: New Delhi</p>
+    </div>
+
+    <div class="footer">
+      © 2025 Garima | Creative CV Design
+    </div>
+  </div>
+
+  <script>
+    // Scroll animation effect
+    const sections = document.querySelectorAll('.section');
+    window.addEventListener('scroll', () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) {
+          section.classList.add('visible');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
